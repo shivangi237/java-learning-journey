@@ -4,6 +4,7 @@ Hi, I'm Shivangi Kulkarni, a B.Tech CSE student learning Java for backend develo
 
 ## Progress
 - Day 1: Java basics — first program, variables, literals, taking input with Scanner, CBSE percentage calculator, Chapter 1 practice set
+- Day 2: Operators and expressions — arithmetic, assignment, comparison, logical and bitwise operators, precedence and associativity, resulting data types, increment/decrement, Chapter 2 practice set
 
 ## Also see
 - LeetCode solutions: https://github.com/shivangi237/java-practice
